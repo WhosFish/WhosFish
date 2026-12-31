@@ -18,6 +18,12 @@ I built the shooting prototype for a five-person team, including target spawning
 
 [View my commits](https://github.com/rysanders18/Aim-Clicker/commits?author=WhosFish)
 
+### [Python Fuzz Tester](https://github.com/WhosFish/group22-fuzz-tester) — Python, unittest
+
+I implemented four input mutation strategies and created a test program that simulates a buffer boundary error. I wrote **10 automated tests** covering the mutation logic, empty inputs, invalid types, and oversized inputs.
+
+[View my contributions](https://github.com/WhosFish/group22-fuzz-tester/commits?author=WhosFish)
+
 ### Stateful TCP Firewall — Python, pytest
 
 I built the rule engine for a team project. When a packet is rejected, the engine restores the prior connection state. I wrote **35 test cases** covering rule precedence, input validation, and state rollback.
