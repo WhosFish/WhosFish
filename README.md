@@ -35,3 +35,8 @@ I built the rule engine for a team project. When a packet is rejected, the engin
 I implemented the game environment for our team's search algorithms, including legal moves, piece placement, and win detection in four directions.
 
 [View my implementation](https://github.com/WhosFish/connect4-ai/commit/62b70e42c5fdfeab8a4dcc623dc2f213e54a7d04)
+
+## Contact
+
+- **LinkedIn:** [Yan Tong](https://www.linkedin.com/in/yan-tong-security/)
+- **Email:** [tonytong1177@hotmail.com](mailto:tonytong1177@hotmail.com)
