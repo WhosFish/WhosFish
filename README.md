@@ -1,16 +1,31 @@
-## Hi there 👋
+# Yan Tong
 
-<!--
-**WhosFish/WhosFish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.S. student in Computer Science and Software Engineering at Auburn University. Expected graduation **Spring 2027**.
 
-Here are some ideas to get you started:
+I'm looking for full-time roles in **game integrity, security testing, and software QA**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research
+
+How can a game server distinguish aim assistance from skilled play?
+
+For my master's thesis, I'm examining Counter-Strike 2 gameplay data and exploring how to measure false positives alongside detection rates.
+
+## Selected projects
+
+### [Aim Clicker](https://github.com/rysanders18/Aim-Clicker) — Unity
+
+I built the shooting prototype for a five-person team, including target spawning and timed removal. I also implemented passive income, upgrades, and the shop interface.
+
+[View my commits](https://github.com/rysanders18/Aim-Clicker/commits?author=WhosFish)
+
+### Stateful TCP Firewall — Python, pytest
+
+I built the rule engine for a team project. When a packet is rejected, the engine restores the prior connection state. I wrote **35 test cases** covering rule precedence, input validation, and state rollback.
+
+*The team repository is private.*
+
+### [Connect Four AI](https://github.com/WhosFish/connect4-ai) — Python, NumPy
+
+I implemented the game environment for our team's search algorithms, including legal moves, piece placement, and win detection in four directions.
+
+[View my implementation](https://github.com/WhosFish/connect4-ai/commit/62b70e42c5fdfeab8a4dcc623dc2f213e54a7d04)
